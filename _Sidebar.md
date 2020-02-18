@@ -1,2 +1,2 @@
-- [About](About.md)
-- [YutilsCpp](YutilsCpp.md)
+- [About](https://github.com/fdar0536/SubFX/wiki/About)
+- [YutilsCpp](https://github.com/fdar0536/SubFX/wiki/YutilsCpp)

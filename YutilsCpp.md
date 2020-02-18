@@ -22,4 +22,4 @@ The entire library is written in c++, you can bind to another language rather th
 
 ## Document
 
-Please refer to [here]().
+Please refer to [here](https://github.com/fdar0536/SubFX/wiki/YutilsCpp-Docs).

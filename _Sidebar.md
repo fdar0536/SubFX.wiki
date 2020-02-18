@@ -1,2 +1,5 @@
 - [About](https://github.com/fdar0536/SubFX/wiki/About)
 - [YutilsCpp](https://github.com/fdar0536/SubFX/wiki/YutilsCpp)
+  - [Introduction](https://github.com/fdar0536/SubFX/wiki/YutilsCpp#Introduction)
+  - [Dependencies](https://github.com/fdar0536/SubFX/wiki/YutilsCpp#Dependencies)
+  - [Documents](https://github.com/fdar0536/SubFX/wiki/YutilsCpp-Docs)

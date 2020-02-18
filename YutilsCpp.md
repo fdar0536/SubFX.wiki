@@ -5,10 +5,10 @@ The entire library is written in c++, you can bind to another language rather th
 
 ## Menu
 
-- [Dependency](#Dependency)
-- [Document](#Document)
+- [Dependencies](#Dependencies)
+- [Documents](#Documents)
 
-## Dependency
+## Dependencies
 
 - C++14
 - [Boost C++ Libraries](https://www.boost.org)
@@ -20,6 +20,6 @@ The entire library is written in c++, you can bind to another language rather th
 - [pybind11](https://github.com/pybind/pybind11) (Optional)
 - [Python3](https://www.python.org) or later (Optional)
 
-## Document
+## Documents
 
 Please refer to [here](https://github.com/fdar0536/SubFX/wiki/YutilsCpp-Docs).

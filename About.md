@@ -1,4 +1,4 @@
-A scripting tool for creating karaoke subtitle effects.  
+This is a scripting tool for creating karaoke subtitle effects.  
 Now is under development.
 
 ## TODO

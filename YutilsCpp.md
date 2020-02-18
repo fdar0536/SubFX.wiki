@@ -1,0 +1,25 @@
+## Introduction
+
+This is core library for SubFX, a modified version of [Yutils](https://github.com/Youka/Yutils).  
+The entire library is written in c++, you can bind to another language rather than Python.  
+
+## Menu
+
+- [Dependency](#Dependency)
+- [Document](#Document)
+
+## Dependency
+
+- C++14
+- [Boost C++ Libraries](https://www.boost.org)
+  - Regex with [ICU](http://site.icu-project.org)
+  - Lexical Cast
+  - Math (Headers only)
+  - Locale (Windows only)
+- [Pango](https://pango.gnome.org) (Non-Windows only)
+- [pybind11](https://github.com/pybind/pybind11) (Optional)
+- [Python3](https://www.python.org) or later (Optional)
+
+## Document
+
+Please refer to [here]().

@@ -50,6 +50,7 @@ std::string colorAlphaToString(std::vector<uint8_t> &input);
 ```
 input = \[a\] or \[r, g, b\] or \[r, g, b, a\]  
 Converts color or alpha to ASS presentation.  
+This function may **throw std::invalid_argument**.  
 input **must contain 1, 3 or 4 elements**.  
 If input has 1 element, output will be an ASS alpha presentation(&HAA&).  
 If input has 3 elements, output will be an ASS color presentation(&HBBGGRR&).  

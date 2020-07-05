@@ -21,7 +21,7 @@ create(std::string &family,
         double yscale = 1.,
         double hspace = 0.);
 ```
-Create class Math object.  
+Create class FontHandle object.  
 If failed, it will return nullptr.  
 This function may **throw std::invalid_argument**.  
 - family: the font family.  

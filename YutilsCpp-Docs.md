@@ -3,6 +3,6 @@ All APIs are under namespace SubFX::Yutils.
 
 ## Index
 
-- [namespace Math](https://github.com/fdar0536/SubFX/wiki/class-Yutils-Math)
+- [namespace Math](https://github.com/fdar0536/SubFX/wiki/namespace-Yutils::Math)
 - [namespace Ass](https://github.com/fdar0536/SubFX/wiki/class-Yutils-Ass)
 - [class FontHandle](https://github.com/fdar0536/SubFX/wiki/class-Yutils-FontHandle)

@@ -1,19 +1,11 @@
-This class is defined in ass.hpp.
+This namespace is defined in ass.hpp.
 
-## Public member functions
+## Functions
 
-- [create](#create)
 - [stringToMs](#stringToMs)
 - [msToString](#msToString)
 - [stringToColorAlpha](#stringToColorAlpha)
 - [colorAlphaToString](#colorAlphaToString)
-
-### create
-
-```c++
-static std::shared_ptr<Ass> create();
-```
-Create class Ass object. If failed, it will return nullptr.
 
 ### stringToMs
 

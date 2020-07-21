@@ -1,8 +1,7 @@
-This class is defined in math.hpp.
+This namespace is defined in math.hpp.
 
-## Public member functions
+## Functions
 
-- [create](#create)
 - [arc_curve](#arccurve)
 - [bezier](#bezier)
 - [degree](#degree)
@@ -16,13 +15,6 @@ This class is defined in math.hpp.
 - [ellipse](#ellipse)
 - [randomway](#randomway)
 - [rotate](#rotate)
-
-### create
-
-```c++
-static std::shared_ptr<Math> create()
-```
-Create class Math object. If failed, it will return nullptr.
 
 ### arc_curve
 
